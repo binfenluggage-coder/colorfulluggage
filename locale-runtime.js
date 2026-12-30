@@ -4,6 +4,10 @@
   const base = new URL('.', script.src);
   const current = document.documentElement.dataset.locale || 'en';
   const page = document.documentElement.dataset.page || 'index.html';
+  const brandName = document.querySelector('header.nav .brand strong');
+  if (brandName && brandName.textContent.trim() === 'Colorful luggage') {
+    brandName.textContent = 'Colorful Luggage';
+  }
   const languages = [
     ['en', 'English', 'EN'], ['zh', '简体中文', '中文'],
     ['es', 'Español', 'ES'], ['fr', 'Français', 'FR'],
