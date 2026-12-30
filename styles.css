@@ -25,7 +25,7 @@
 .nav .brand img { width: 42px; height: 42px; flex: 0 0 42px; filter: none; }
 .home-video-page .nav .brand img { width: 48px; height: 48px; flex-basis: 48px; filter: none; }
 .nav .brand > span { margin-top: 0; }
-.nav .brand strong { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-style: normal; font-weight: 600; font-size: 30px; line-height: 1.15; letter-spacing: 0; text-transform: none; white-space: nowrap; }
+.nav .brand strong { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-style: normal; font-weight: 600; font-size: 30px; line-height: 1.15; letter-spacing: 0; text-transform: capitalize; white-space: nowrap; }
 .nav .brand span span { font-size: 11px; letter-spacing: 0; }
 @media (max-width: 960px) {
   .nav .nav-inner { gap: 12px; }
